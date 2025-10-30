@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电子出门条系统 - 超级管理员</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>超级管理员页面</h1>
+        <form id="superadminForm">
+            <div class="form-group">
+                <label for="superadminPassword">超级管理员密码</label>
+                <input type="password" id="superadminPassword" name="superadminPassword" required>
+            </div>
+            <div class="form-group">
+                <label for="role">选择角色</label>
+                <select id="role" name="role" required>
+                    <option value="teacher">班主任</option>
+                    <option value="security">保安</option>
+                </select>
+            </div>
+            <button type="submit">生成验证码</button>
+            <p id="message" class="message"></p>
+            <div id="verificationCodeDisplay" style="margin-top: 20px; font-size: 1.2em; font-weight: bold; color: #333;"></div>
+        </form>
+        <p style="text-align: center; margin-top: 20px;">
+            <a href="index.html" class="button-link">返回登录</a>
+        </p>
+    </div>
+
+    <script src="assets/js/superadmin.js"></script>
+</body>
+</html>
