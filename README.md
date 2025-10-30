@@ -1,4 +1,4 @@
-# Campus-Pass：校园通行管理系统（练手项目）
+# Campus-Pass：校园通行管理系统
 
 ## 🚀 项目简介
 
@@ -93,7 +93,7 @@ define('SUPERADMIN_PASSWORD', 'your_superadmin_password');
 
 ---
 
-# Campus-Pass: Campus Access Management System (Practice Project)
+# Campus-Pass: Campus Access Management System
 
 ## 🚀 Project Introduction
 
@@ -185,3 +185,4 @@ This project is a practice project. If you have any suggestions for the code or 
 ## 📜 License
 
 This project is released under the MIT License.
+
