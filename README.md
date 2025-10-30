@@ -1,4 +1,4 @@
-# Campus-Pass：校园通行管理系统（练手项目）
+# Campus-Pass：校园通行管理系统
 
 ## 🚀 项目简介
 
@@ -90,3 +90,4 @@ define('SUPERADMIN_PASSWORD', 'your_superadmin_password');
 ## 📜 许可证
 
 本项目依据 MIT 许可证发布。
+
