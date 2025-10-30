@@ -1,4 +1,4 @@
-# Campus-Pass：校园通行管理系统
+# Campus-Pass：校园通行管理系统（练手项目）
 
 ## 🚀 项目简介
 
@@ -91,3 +91,97 @@ define('SUPERADMIN_PASSWORD', 'your_superadmin_password');
 
 本项目依据 MIT 许可证发布。
 
+---
+
+# Campus-Pass: Campus Access Management System (Practice Project)
+
+## 🚀 Project Introduction
+
+Campus-Pass is an intelligent pass system designed to solve campus access management problems. This project aims to improve the efficiency of school safety management and simplify the entry and exit procedures for faculty, staff, students, and visitors. This is a practice project, but its functionality is sufficient to meet daily campus access management needs.
+
+## ✨ Core Features
+
+*   **Multi-role Intelligent Authentication**: The system supports registration and login for different roles such as students, teachers, administrators, and security personnel, providing customized identity recognition and access permissions.
+*   **Pass Generation**: Administrators or teachers can generate electronic passes for students.
+*   **Real-time Pass Management**: Provides functions for viewing, updating, and revoking passes to ensure campus safety.
+*   **Security Verification**: Security personnel can quickly verify the validity of passes through the system, improving access efficiency.
+*   **Personalized Dashboard**: Provides customized dashboards for different roles, displaying relevant information and operations.
+
+## 🛠️ Technology Stack
+
+*   **Backend**: PHP
+*   **Database**: MySQL
+*   **Frontend**: HTML, CSS, JavaScript
+
+## 📂 Project Structure Overview
+
+```
+.
+├── api/                  # Core backend API interfaces, providing data interaction services
+├── assets/               # Static resource library (CSS styles, JavaScript scripts), beautifying the interface and enhancing interaction
+├── config.php            # Global configuration file, centrally managing database connections and other key system settings
+├── database.sql          # Database structure definition file, one-click database deployment
+├── index.html            # Project entry page, welcoming users
+├── register.html         # User registration interface, starting the campus access journey
+├── security_dashboard.php # Security personnel exclusive dashboard, efficiently performing access verification
+├── superadmin.html       # Super administrator control center, comprehensive system control
+├── teacher_dashboard.php # Teacher exclusive dashboard, conveniently managing student passes
+└── README.md             # Project documentation, your guide to understanding and using this project
+```
+
+## 🚀 Quick Deployment Guide
+
+### 1. Database Setup
+
+1.  **Create Database**: Create a new database in your MySQL server, for example, `campus_pass_db`.
+2.  **Import Database Structure**: Import the `database.sql` file into the database you just created to complete the basic structure setup.
+3.  **Configure Database Connection**: Edit the `config.php` file to update the database connection information, ensuring the system can correctly connect to your database:
+
+    ```php
+    define('DB_HOST', 'localhost');
+    define('DB_NAME', 'your_database_name'); // Please replace with your database name
+    define('DB_USER', 'your_database_user'); // Please replace with your database username
+    define('DB_PASS', 'your_database_password'); // Please replace with your database password
+    define('DB_CHARSET', 'utf8');
+    ```
+
+### 2. Super Administrator Password Setting
+
+For system security, please be sure to edit the `config.php` file and set your exclusive super administrator password:
+
+```php
+// Super administrator password, please replace with your actual password, strong passwords are highly recommended!
+define('SUPERADMIN_PASSWORD', 'your_superadmin_password');
+```
+
+### 3. Web Server Configuration
+
+Deploy the entire project files to the root directory or a specified subdirectory of your web server (e.g., Apache, Nginx). Please ensure that your server has PHP environment correctly installed and configured.
+
+### 4. Launch and Access
+
+Enter your server address in the browser, for example, `http://localhost/Campus-Pass/index.html`, to experience the functions of Campus-Pass.
+
+### 5. Live Demo
+
+You can visit the following link to experience the online demo of Campus-Pass:
+[https://campus-pass.simonguo.me](https://campus-pass.simonguo.me)
+
+**Super Administrator Entry**: [https://campus-pass.simonguo.me/superadmin.html](https://campus-pass.simonguo.me/superadmin.html)
+**Password**: `SimonGuo666`
+
+## 💡 Usage Flow
+
+1.  **New User Registration**: For first-time use, please complete registration through the `register.html` page and select your role.
+2.  **Secure Login**: Log in to the system with your registered account to enter your exclusive workbench.
+3.  **Role Function Exploration**:
+    *   **Teacher/Administrator**: After logging in, you can access `teacher_dashboard.php` or `superadmin.html` to manage passes.
+    *   **Security Personnel**: After logging in, you can access `security_dashboard.php` to perform pass verification.
+
+## 🤝 Contribution and Support
+
+This project is a practice project. If you have any suggestions for the code or find bugs, you are welcome to communicate with me by submitting an Issue or Pull Request.
+
+## 📜 License
+
+This project is released under the MIT License.
